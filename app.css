@@ -1,0 +1,44 @@
+#tooltip
+{
+  position: absolute;
+  background-color: black;
+  color: white;
+  opacity: 80%;
+  font-family: Tahoma;
+  Padding: 10px;
+  border: 1px solid black;
+  border-radius: 8px;
+  text-align: center;
+}
+
+
+
+#header
+{
+  width: 100%;
+  background-color: #071952;
+  color: white;
+  font-family: tahoma;
+  padding: 10px;
+  text-align: center;
+}
+
+#title
+{
+  font-size: 40px;
+  font-weight: bold;
+}
+
+#description
+{
+  font-size: 30px;
+}
+
+#heatmap-container
+{
+  border: 5px solid #bb2525;
+  border-radius: 25px;
+  margin: 10px;
+  
+  
+}
